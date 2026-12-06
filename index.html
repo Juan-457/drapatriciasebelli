@@ -314,6 +314,32 @@
       transform:translateY(-1px);
     }
 
+
+    .od .ebook-box{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:14px;
+      margin-top:12px;
+      padding:22px 20px;
+      border:1px solid #d1fae5;
+      border-radius:14px;
+      background:#f0fdf4;
+      text-align:center;
+    }
+    .od .ebook-box p{ margin:0; }
+    .od .ebook-precio{ font-size:1.15rem; color:#065f46; }
+    .od .ebook-acciones{ display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+    .od .ebook-secundario{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:10px 22px; border-radius:999px; font-weight:700; text-decoration:none;
+      color:#047857; border:2px solid #047857; background:transparent;
+      transition:background .15s ease, color .15s ease;
+    }
+    .od .ebook-secundario:hover,
+    .od .ebook-secundario:focus-visible{ background:#047857; color:#fff; }
+    .od .ebook-nota{ font-size:.9rem; color:#4b5563; }
+
     .faq-list{
       margin-top:10px;
       display:flex;
@@ -676,6 +702,7 @@
           <a href="#sobre">La clínica</a>
           <a href="#tratamientos">Tratamientos</a>
           <a href="#ninos">Niños</a>
+          <a href="#libro">E-book</a>
           <a href="#faqs">FAQs</a>
           <a href="#turnos">Turnos</a>
         </div>
@@ -765,6 +792,32 @@
             “Me explicaron todo y sentí que estaba en buenas manos.”
             <strong>Victoria</strong>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN E-BOOK -->
+    <section id="libro">
+      <div class="seccion">
+        <h2>📖 El e-book de la Dra. Patricia Sebelli</h2>
+        <div class="ebook-box">
+          <p>
+            La Dra. Sebelli reunió en un e-book lo que comparte cada día en el consultorio,
+            explicado de forma simple para leer en casa.
+          </p>
+          <p class="ebook-precio"><strong>USD 9,45</strong> · se paga en pesos con Mercado Pago</p>
+          <div class="ebook-acciones">
+            <a class="academia-link" id="ebookComprar"
+               href="https://n8n.srv1089625.hstgr.cloud/webhook/ebook-patricia"
+               onclick="if(window.gtag){gtag('event','begin_checkout',{currency:'USD',value:9.45,items:[{item_id:'ebook-patricia',item_name:'E-book Dra. Sebelli'}]});}">
+              🛒 Comprar e-book
+            </a>
+            <a class="ebook-secundario" href="https://www.calameo.com/read/007321951e28e13dbcb91"
+               target="_blank" rel="noopener">
+              👀 Ver el libro
+            </a>
+          </div>
+          <p class="ebook-nota">Después del pago te llega por mail el link para descargar el PDF.</p>
         </div>
       </div>
     </section>
