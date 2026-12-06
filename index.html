@@ -328,6 +328,7 @@
       text-align:center;
     }
     .od .ebook-box p{ margin:0; }
+    .od .ebook-portada{ width:min(240px,70%); height:auto; border-radius:8px; box-shadow:0 8px 24px rgba(0,0,0,.18); }
     .od .ebook-precio{ font-size:1.15rem; color:#065f46; }
     .od .ebook-acciones{ display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
     .od .ebook-secundario{
@@ -799,22 +800,20 @@
     <!-- SECCIÓN E-BOOK -->
     <section id="libro">
       <div class="seccion">
-        <h2>📖 El e-book de la Dra. Patricia Sebelli</h2>
+        <h2>📖 BIOGROWTH, el e-book de la Dra. Patricia Sebelli</h2>
         <div class="ebook-box">
+          <img class="ebook-portada" src="ebook-biogrowth-portada.jpg" width="480" height="681" loading="lazy"
+               alt="Tapa del e-book BIOGROWTH de la Dra. Patricia Sebelli: postura y hábitos de los niños en la era digital">
           <p>
-            La Dra. Sebelli reunió en un e-book lo que comparte cada día en el consultorio,
-            explicado de forma simple para leer en casa.
+            Aprendé a identificar y mejorar la postura y los hábitos de los niños en la era digital,
+            con herramientas simples para aplicar en casa desde el primer día.
           </p>
           <p class="ebook-precio"><strong>USD 9,45</strong> · se paga en pesos con Mercado Pago</p>
           <div class="ebook-acciones">
             <a class="academia-link" id="ebookComprar"
                href="https://n8n.srv1089625.hstgr.cloud/webhook/ebook-patricia"
-               onclick="if(window.gtag){gtag('event','begin_checkout',{currency:'USD',value:9.45,items:[{item_id:'ebook-patricia',item_name:'E-book Dra. Sebelli'}]});}">
+               onclick="if(window.gtag){gtag('event','begin_checkout',{currency:'USD',value:9.45,items:[{item_id:'ebook-patricia',item_name:'BIOGROWTH - E-book Dra. Sebelli'}]});}">
               🛒 Comprar e-book
-            </a>
-            <a class="ebook-secundario" href="https://www.calameo.com/read/007321951e28e13dbcb91"
-               target="_blank" rel="noopener">
-              👀 Ver el libro
             </a>
           </div>
           <p class="ebook-nota">Después del pago te llega por mail el link para descargar el PDF.</p>
